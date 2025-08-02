@@ -1,0 +1,162 @@
+.maincontainer{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    /* background-color:grey ; */
+}
+.maincontainer>img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    object-fit: cover;
+    object-position: 65%;
+}
+.textbox{
+
+     width: 600px;
+    height: 100vh;
+    position: absolute;
+    top: 25%;
+    left: 8%;
+    /* background-color: red; */
+     /* height: 100vh; */
+  /* background: url('your-background-image.jpg') no-repeat right center; */
+  background-size: cover;
+  display: flex;
+  /* align-items: center; */
+  padding-left: 80px;
+}
+
+/* .hero {
+  height: 100vh;
+  background: url('your-background-image.jpg') no-repeat right center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+} */
+
+.hero-content {
+    height: 400px;
+  max-width: 650px;
+  /* background: rgba(255, 255, 255, 0.9); */
+  padding: 10px;
+  border-radius: 45px;
+  gap: 10px;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  font-weight:bolder;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.newsletter-form button {
+  background-color: #ff3c00;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+
+
+
+.quality-management {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.quality-management h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.quality-management p {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.service-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.icon img {
+  width: 40px;
+  height: 40px;
+}
+
+/* .pink { background: #ff4081; }
+.purple { background: #a259ff; }
+.blue { background: #3f88c5; }
+.lightblue { background: #82b1ff; }
+.orange { background: #ff7043; }
+.yellow { background: #ffd740; } */
+
+.service-card h3 {
+  margin: 10px 0 10px;
+  font-size: 1.1rem;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #666;
+} 
+
+
+.imageslider{
+  height: 400px;
+
+}
+.carousel-item>img{
+  object-fit: cover !important;
+  object-position: 50% 80%;
+
+}
